@@ -1,0 +1,32 @@
+# Local measurements and generated runs (never add raw logs to Git)
+/results/
+/logs/
+/traces/
+/saturatr-derived/
+/network-baseline/
+/run-*/
+*.tar.gz
+*.part
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+/sender/*.o
+/sender/*.rpo
+/sender/depend
+/sender/saturatr
+/sender/send1way
+/sender/buffer-setpoint
+/sender/controlled-delay
+/sender/cellsim
+/sender/cellsim-tap
+/infer/*.o
+/infer/depend
+# Local historical workflow versions (not deleted from disk)
+/scripts/saturatr_workflow_v*.py
+/scripts/saturatr_trace_mpshell_v*.py
+/scripts/saturatr_wifi_v*.py

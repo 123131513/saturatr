@@ -1,0 +1,28 @@
+{
+  "if_num": 2,
+  "log_file": "mpshell.log",
+  "if_configs": [
+    {
+      "delay": 9,
+      "uplink": "/absolute/path/path0.trace",
+      "downlink": "/absolute/path/24M.down",
+      "queue_params": {
+        "type": "codel",
+        "packets": 500,
+        "target": 5,
+        "interval": 100
+      }
+    },
+    {
+      "delay": 59,
+      "uplink": "/absolute/path/path1.trace",
+      "downlink": "/absolute/path/24M.down",
+      "queue_params": {
+        "type": "codel",
+        "packets": 500,
+        "target": 5,
+        "interval": 100
+      }
+    }
+  ]
+}
